@@ -1,7 +1,7 @@
 {
   "name": "AgntSpark Console",
   "short_name": "AgntSpark",
-  "description": "Deploy and manage AI agents on AgntSpark.",
+  "description": "AgntSpark sells API tokens to users. A basic plan is available, and customers can buy token packs separately.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0f1117",
