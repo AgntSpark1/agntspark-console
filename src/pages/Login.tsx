@@ -76,6 +76,20 @@ export default function Login() {
               <p className="mt-1 text-xs leading-5 text-slate-400">Customers can buy token packs separately.</p>
             </div>
           </div>
+
+          <a
+            href="https://api.agntspark.com"
+            className="btn-primary mt-5 w-fit"
+          >
+            Buy API tokens
+          </a>
+          <p className="mt-2 text-xs leading-5 text-slate-500">
+            Buy API tokens or token packs at{' '}
+            <a href="https://api.agntspark.com" className="text-brand-400 hover:underline">
+              api.agntspark.com
+            </a>
+            .
+          </p>
         </div>
 
         <div className="w-full max-w-sm lg:justify-self-end">
